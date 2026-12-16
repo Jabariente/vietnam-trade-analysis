@@ -1,6 +1,12 @@
 # Vietnam Export Dynamics: Japan, Netherlands & Italy (2015–2024)
 
-A bilateral trade analysis built on UN Comtrade data, examining how Vietnam's export relationships with three partners evolved over ten years — and what the composition shifts reveal about Vietnam's position in global supply chains.
+A bilateral trade analysis built on UN Comtrade data, examining how Vietnam's export relationships with three partners evolved over ten years and what the composition shifts reveal about Vietnam's position in global supply chains.
+
+*Update, December 2026
+v1 was my first pass. I built the pipeline and the Power BI dashboard on figures I compiled from public sites (OEC, Trading Economics, EuroCham). The 2024 values were estimates based on trend, not official data.
+When I rechecked, I found that some numbers in this README do not match the files in this repo, for example the 58% to 72% electronics share. Please treat those numbers as replaced. 
+v2 rebuilds the analysis from direct UN Comtrade and Eurostat downloads and tests how much the Rotterdam Effect bends the Netherlands numbers. It is in the v2/ folder
+I am aware of the implications of the flaws in my methodology. This is my independent research, and I will continue to learn and improve this analysis initiative. 
 
 **Tools:** Python · SQLite · Power BI Desktop  
 **Data:** UN Comtrade · World Bank · Eurostat  
