@@ -23,7 +23,6 @@
 | 2 | Czechia has no 2015 data in D2. | Open |
 | 3 | 8 member-years in D4 where the chapters fall short of the total. | Open |
 | 4 | Check 4 failed by 0.16 pp beyond tolerance. | Open |
-<img width="394" height="282" alt="image" src="https://github.com/user-attachments/assets/27ae5d31-059c-4ba1-a466-3fbf813a382c" />
 
 
 | Year | EUR/USD Rate |
