@@ -23,4 +23,23 @@
 | 2 | Czechia has no 2015 data in D2. | Open |
 | 3 | 8 member-years in D4 where the chapters fall short of the total. | Open |
 | 4 | Check 4 failed by 0.16 pp beyond tolerance. | Open |
+<img width="394" height="282" alt="image" src="https://github.com/user-attachments/assets/27ae5d31-059c-4ba1-a466-3fbf813a382c" />
+
+
+| Year | EUR/USD Rate |
+| :--- | :--- |
+| 2015 | 1.1095 |
+| 2016 | 1.1069 |
+| 2017 | 1.1297 |
+| 2018 | 1.1810 |
+| 2019 | 1.1195 |
+| 2020 | 1.1422 |
+| 2021 | 1.1827 |
+| 2022 | 1.0530 |
+| 2023 | 1.0813 |
+| 2024 | 1.0824 |
+| 2025 | 1.1300 |
+
+
+| D5 | `ecb_eurusd_yearly_9a0JuN.csv` | ECB Data Portal (`EXR.A.USD.EUR.SP00.A`) | 2026-12-21 | 27 (11 used: 2015–2025) | Annual USD/EUR reference exchange rate |
 
