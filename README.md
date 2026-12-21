@@ -2,6 +2,8 @@
 
 A bilateral trade analysis built on UN Comtrade data, examining how Vietnam's export relationships with three partners evolved over ten years and what the composition shifts reveal about Vietnam's position in global supply chains.
 
+**Current work: [v2, Beyond the Rotterdam Effect](v2/README.md).** What follows is my first pass (v1)
+
 *Update, December 2026
 v1 was my first pass. I built the pipeline and the Power BI dashboard on figures I compiled from public sites (OEC, Trading Economics, EuroCham). The 2024 values were estimates based on trend, not official data.
 When I rechecked, I found that some numbers in this README do not match the files in this repo, for example the 58% to 72% electronics share. Please treat those numbers as replaced. 
