@@ -29,13 +29,13 @@ E2 = ["84", "85"]
 
 
 def electronics_share(df, code_col, val_col, year_col, codes):
-    """Electronics as a percent of the TOTAL line, one number per year."""
+
     total = df[df[code_col] == "TOTAL"].groupby(year_col)[val_col].sum()
     part = df[df[code_col].isin(codes)].groupby(year_col)[val_col].sum()
     return part / total * 100
 
 
-# ---- Series A is done for me. I read it line by line before I touch the rest. ----
+
 A_E1 = electronics_share(d1, "cmdCode", "primaryValue", "refYear", E1)
 A_E2 = electronics_share(d1, "cmdCode", "primaryValue", "refYear", E2)
 
@@ -46,7 +46,6 @@ B_E1 = electronics_share(d4_nl, "product", "OBS_VALUE", "year", E1)
 B_E2 = electronics_share(d4_nl, "product", "OBS_VALUE", "year", E2)
 
 # ---- TODO 2: series C (Vietnam to the EU-27) ----
-# electronics_share() already uses .groupby(year_col).sum(), which automatically sums across all 27 partner blocks per year.
 C_E1 = electronics_share(d2, "cmdCode", "primaryValue", "refYear", E1)
 C_E2 = electronics_share(d2, "cmdCode", "primaryValue", "refYear", E2)
 
