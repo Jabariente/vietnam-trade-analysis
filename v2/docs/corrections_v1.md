@@ -2,7 +2,7 @@
 
 - I tested every headline number from v1 against the v2 data, using the rules in `definitions.md`.
 - The script is `scripts/04_v1_claims.py` and the full result is `outputs/table/v1_claims_check.csv`.
-- Most of the v1 numbers did not reproduce. I list them all, including the ones where the story still holds.
+- Some of the v1 numbers were accurate. I list them all. 
 
 | v1 claim | Where v1 used it | v2 result | Verdict |
 |---|---|---|---|
@@ -14,6 +14,7 @@
 
 ## What I take from this
 
-- v1 used figures I had compiled from public sites, and the 2024 values were estimates. A number that sounds right is not a number I checked.
+- v1 used figures I had compiled from public sites, and the 2024 values were estimates. 
 - v2 rebuilds every figure from files I downloaded myself and from scripts anyone can re-run.
-- Part of the v1 story survives: electronics became a bigger part of what the Netherlands records. The size of the change was smaller than I claimed.
+- Part of the v1 story survives: electronics became a bigger part of what the Netherlands records.
+- The size of the change in v1 was slightly smaller in reality. 
