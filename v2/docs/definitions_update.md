@@ -1,9 +1,8 @@
 # Definitions and rules (v2)
 
-- I wrote the rules in this file before I looked at any v2 data, so I could not bend them to fit the results.
 - Anything I changed afterwards is listed in the last table, with the date and the reason.
 
-## In one minute
+## Overview
 
 - Every trade flow is counted twice: Vietnam counts an export, the importing side counts an import. The two counts rarely match.
 - Rotterdam is Europe's biggest port of entry, so Dutch numbers may include goods that only pass through.
