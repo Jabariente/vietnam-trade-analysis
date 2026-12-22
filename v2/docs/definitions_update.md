@@ -62,7 +62,7 @@ A claim counts as reproduced only if one of my definitions gives the number (wit
 | Electronics were about 27% of exports to Italy | E1 and E2, 2023 and 2015, Vietnam side |
 | The Netherlands was 24.56% of EU imports | Both shares from the formulas above |
 
-## Checks before I trust the data
+## Checks (Cross-check and Double-check)
 
 - The chapters add up to the total in every file (within 1%).
 - The EU-27 total matches the sum of the member states (within 1%), and all 27 countries show up in the Vietnam-side file.
@@ -72,7 +72,7 @@ A claim counts as reproduced only if one of my definitions gives the number (wit
 
 If a check fails, I look for the reason and write it in `data_log.md`. I do not change the tolerance.
 
-## Changes after I wrote this
+## Changes
 
 | Date | What I changed | Originally | Why |
 |---|---|---|---|
