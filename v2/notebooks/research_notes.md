@@ -28,7 +28,7 @@ When I ran `04_v1_claims.py` against raw UN Comtrade and Eurostat files, almost 
 
 ---
 
-## 3. The Turning Point: From "Wrong Numbers" to *Beyond the Rotterdam Effect*
+## 3. The Turning Point: From Wrong Numbers to Beyond The Rotterdam Effect
 
 Looking closely at why `v1` went wrong led me directly to the central question of `v2`:
 
@@ -40,8 +40,7 @@ Looking closely at why `v1` went wrong led me directly to the central question o
 
 ## 4. What I Would Tell Someone Reading This Repo
 
-* **Why I kept `v1` public:** Hiding `v1` would make my GitHub look cleaner, but it would erase how I actually learned to do empirical work. Moving `v1` into `/v1` and publishing `corrections_v1.md` is my way of keeping an honest audit trail.
-* **What changed in how I work:** 
+* **What changed in how I work/ What lessons I leanred:** 
   1. Never trust a number I cannot trace back to a raw CSV and a reproducible Python script.
   2. Never mix reporter-side and partner-side trade data without testing the mirror gap first.
   3. When a result contradicts what I expect, check the measurement system before assuming the economy changed.
