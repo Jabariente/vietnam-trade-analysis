@@ -11,7 +11,7 @@
 
 When I ran `04_v1_claims.py` against raw UN Comtrade and Eurostat files, almost none of my headline numbers from `v1` held up. 
 
-* **First instinct:** Embarrassment. I had used those exact figures - like *"electronics reached 72% of exports to the Netherlands in 2024"* and *"exports grew 51%"*—in my `v1` README and even in an early college application essay.
+* **First instinct:** Embarrassment. I had used those exact figures - like *"electronics reached 72% of exports to the Netherlands in 2024"* and *"exports grew 51%"* - in my `v1` README and even in an early college application essay.
 * **Second instinct:** Curiosity. Instead of quietly deleting `v1`, I wanted to know *why* a student sitting in Vietnam looking at public trade summaries gets one story, while official bilateral mirror datasets tell a much more complicated one.
 * **Core realization:** In `v1`, I treated trade statistics like fixed facts on a scoreboard. In `v2`, I realized trade data is a paper trail recorded by two different customs systems at opposite ends of a shipping route - and the gap between them is actually the real story.
 
