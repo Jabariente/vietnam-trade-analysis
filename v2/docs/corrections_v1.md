@@ -2,7 +2,7 @@
 
 - I tested each headline number from v1 against the v2 data, using the rules in [definitions.md](definitions.md).
 - Script: [04_v1_claims.py](../scripts/04_v1_claims.py). Full result: [v1_claims_check.csv](../outputs/table/v1_claims_check.csv).
-- Most v1 numbers did not reproduce. One held on a single series.
+- A number of v1 figures did not reproduce. 
 
 | v1 claim | Where v1 used it | v2 result | Verdict |
 |---|---|---|---|
@@ -18,3 +18,5 @@
 - v2 rebuilds the figures from files I downloaded and from scripts anyone can re-run.
 - Part of the v1 story remains accurate: electronics and machinery became a bigger part of what the Netherlands records.
 - The rise was about half what I claimed: roughly 7 to 8 points, not 14.
+- Constant cross-check, reassessments with new methods are prerequisites to ensure the accuracy of any projects.
+- Will continue to recheck, improve, and expand my analysis and further research
