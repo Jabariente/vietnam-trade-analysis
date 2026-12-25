@@ -16,5 +16,5 @@
 
 - v1 used figures I had compiled from public sites, and the 2024 values were estimates.
 - v2 rebuilds the figures from files I downloaded and from scripts anyone can re-run.
-- Part of the v1 story survives: electronics and machinery became a bigger part of what the Netherlands records.
+- Part of the v1 story remains accurate: electronics and machinery became a bigger part of what the Netherlands records.
 - The rise was about half what I claimed: roughly 7 to 8 points, not 14.
