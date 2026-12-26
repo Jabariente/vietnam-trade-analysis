@@ -18,4 +18,4 @@ Nguyen Dang Son · Grade 12, Edison Schools Ecopark, Vietnam
 My first pass covered Japan, the Netherlands and Italy with a Power BI dashboard. Several of its headline numbers did not reproduce when I rebuilt the analysis from direct downloads.
 
 - [What changed and why](v2/docs/corrections_v1.md)
-- [The original v1 page](READMEver1.md) (kept for the record; its figures are replaced)
+- [The original v1 page](v1/READMEver1.md) (kept for the record; its figures are replaced)
