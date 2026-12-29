@@ -4,6 +4,8 @@
 
 Nguyen Dang Son · Grade 12, Edison Schools Ecopark, Vietnam · December 2026
 
+**[Read the business memo](Vietnam_EU_Business_Memo_v2.pdf)**
+
 ## The short answer
 
 - **On total trade, the Netherlands looks normal.** For every $100 Vietnam reports sending, the Dutch record $113 and the EU-27 records $114 (average 2019 to 2023).
